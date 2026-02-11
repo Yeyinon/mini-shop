@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Mini Shop Pro | Premium</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+  <div class="logo">
+    <h1>MINI<span>SHOP</span></h1>
+  </div>
+  <div class="cart-indicator">
+    <span class="cart-icon">🛒</span>
+    <span id="cartCount">0</span>
+  </div>
+</header>
+
+<main class="main-container">
+
+  <section class="products">
+    <div class="section-header">
+      <h2>Collection Exclusive</h2>
+      <p>Qualité premium pour votre quotidien.</p>
+    </div>
+    
+    <div class="product-grid">
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80&w=600&auto=format&fit=crop" alt="T-shirt">
+        </div>
+        <div class="product-info">
+          <h3>T-shirt Blanc</h3>
+          <p class="price">25</p>
+          <button class="add-to-cart">Ajouter au panier</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1534215754734-18e55d13e346?q=80&w=600&auto=format&fit=crop" alt="Casquette">
+        </div>
+        <div class="product-info">
+          <h3>Casquette Noire</h3>
+          <p class="price">15</p>
+          <button class="add-to-cart">Ajouter au panier</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1542291026-7eec264c27ff?q=80&w=600&auto=format&fit=crop" alt="Chaussures">
+        </div>
+        <div class="product-info">
+          <h3>Chaussures Sport</h3>
+          <p class="price">85</p>
+          <button class="add-to-cart">Ajouter au panier</button>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <div class="product-image">
+          <img src="https://images.unsplash.com/photo-1556821840-3a63f95609a7?q=80&w=600&auto=format&fit=crop" alt="Sweat">
+        </div>
+        <div class="product-info">
+          <h3>Sweatshirt Gris</h3>
+          <p class="price">45</p>
+          <button class="add-to-cart">Ajouter au panier</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <aside class="cart">
+    <h3>Votre Panier</h3>
+    <ul id="cartItems"></ul>
+    <div class="cart-summary">
+      <p>Total : <strong><span id="totalPrice">0</span> €</strong></p>
+      <button id="checkoutBtn">Commander</button>
+    </div>
+  </aside>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
